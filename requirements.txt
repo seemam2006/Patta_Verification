@@ -1,0 +1,6 @@
+paddleocr
+paddlepaddle
+opencv-pythonpip list
+pillow
+pandas
+gradio

@@ -1,0 +1,17 @@
+{
+    "users": [
+        {
+            "name": "nisha shree",
+            "email": "nisha",
+            "password": "d73d78f8068e30381ad339371463f27915d5756ff7634adf7d7901bbe0478a12",
+            "role": "Bank Officer"
+        },
+        {
+            "name": "nisha shree",
+            "username": "nishashree",
+            "email": "nishashreeb.24cse@kongu.edu",
+            "password": "d73d78f8068e30381ad339371463f27915d5756ff7634adf7d7901bbe0478a12",
+            "role": "Property Buyer"
+        }
+    ]
+}
